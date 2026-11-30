@@ -1,0 +1,8 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://assets.calendly.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://assets.calendly.com; frame-src https://calendly.com; connect-src https://nmephalwzkbztgvoewlx.supabase.co; img-src 'self' data:; font-src 'self' data:;
+/admin/*
+  X-Robots-Tag: noindex, nofollow
